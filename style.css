@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+html,body{
+    width: 100%;
+    height: 100%;
+   background-color: black;
+}
+
+.container{
+    background-color: rgb(79, 202, 223);
+}
+.container h1{
+    color: transparent;
+     padding: 20px;
+    font-size:100px;
+    text-align: center;
+    font-weight:900;
+    color: transparent;
+   background-image: url(https://cdn.pixabay.com/animation/2023/02/24/15/52/15-52-12-954_512.gif);
+   /* background: linear-gradient(red, blue); */
+    background-size: cover;
+    background-clip: text;
+}
+.main{
+    height: 100%;
+    width: 100%;
+    /* background-color: darkcyan; */
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: nowrap;
+    overflow: auto;
+}
+.box{
+    height: 350px;
+    width: 300px;
+    background-color: black;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+    
+}
+.box img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.bottom{
+    height: 100px;
+    width: 100%;
+    padding: 10px;
+    background: linear-gradient(transparent, black);
+    display: flex;
+    position: absolute;
+    /* align-items: center; */
+    justify-content: space-between;
+    bottom: -30%;
+    transition: all ease 0.5s;
+    color: white;
+}
+.box:hover .bottom{
+    bottom: 0;
+}
+.bottom summary{
+    font-size: 25px;
+    list-style: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+details p{
+    color: gray;
+}
+.main::-webkit-scrollbar{
+    background-color: black;
+    height: 5px;
+}
+.main::-webkit-scrollbar-thumb{
+    background-color: aqua;
+    height: 5px;
+}
